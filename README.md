@@ -247,3 +247,4 @@ ALLOWED_MIME_TYPES=image/jpeg,image/png,image/gif,image/webp
 # Frontend URL (for CORS)
 FRONTEND_URL=http://localhost:3001# photo-album-saas
 # photo-album-saas
+# photo-album-saas
